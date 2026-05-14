@@ -1,0 +1,214 @@
+.sidebar {
+
+  width: 280px;
+
+  min-height: 100vh;
+
+  background: #f5f7fb;
+
+  padding: 24px 18px;
+
+  border-right: 1px solid #e2e8f0;
+}
+
+/* TITLE */
+
+.sidebar-title {
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  color: #64748b;
+
+  margin-bottom: 24px;
+
+  letter-spacing: 1px;
+}
+
+/* LINKS */
+
+.sidebar-link {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 14px 16px;
+
+  margin-bottom: 14px;
+
+  border-radius: 14px;
+
+  background: white;
+
+  color: #1e293b;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: all 0.25s ease;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+/* HOVER */
+
+.sidebar-link:hover {
+
+  background: #eef2ff;
+
+  transform: translateX(4px);
+
+  color: #4338ca;
+}
+
+/* ACTIVE */
+
+.active-link {
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #4338ca
+  );
+
+  color: white;
+
+  box-shadow: 0 8px 24px rgba(79,70,229,0.25);
+}
+
+/* BADGES */
+
+.count-badge {
+
+  min-width: 28px;
+
+  height: 28px;
+
+  border-radius: 999px;
+
+  background: #e0e7ff;
+
+  color: #4338ca;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  padding: 0 8px;
+}
+
+/* ACTIVE BADGE */
+
+.active-link .count-badge {
+
+  background: rgba(255,255,255,0.2);
+
+  color: white;
+}
+
+/* URGENT */
+
+.urgent-badge {
+
+  background: #fee2e2;
+
+  color: #dc2626;
+}
+
+
+/* ACTIVE SIDEBAR LINK */
+
+.active-link .sidebar-link{
+  background:linear-gradient(
+    135deg,
+    #4f46e5,
+    #2563eb
+  );
+
+  color:white;
+
+  box-shadow:
+    0 8px 20px rgba(37,99,235,0.25);
+}
+
+/* NORMAL COUNT BADGE */
+
+.count-badge{
+  min-width:30px;
+
+  height:30px;
+
+  border-radius:50%;
+
+  background:#e0e7ff;
+
+  color:#4338ca;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  font-size:14px;
+
+  font-weight:700;
+}
+
+/* URGENT BADGE */
+
+.urgent-badge{
+  min-width:30px;
+
+  height:30px;
+
+  border-radius:50%;
+
+  background:#fee2e2;
+
+  color:#dc2626;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  font-size:14px;
+
+  font-weight:700;
+}
+
+/* ACTIVE BADGE FIX */
+
+.active-link .count-badge,
+.active-link .urgent-badge{
+
+  background:white;
+
+  color:#2563eb;
+
+  font-weight:800;
+}
+
+/* HOVER EFFECT */
+
+.sidebar-link:hover{
+
+  transform:translateY(-2px);
+
+  transition:0.2s ease;
+}

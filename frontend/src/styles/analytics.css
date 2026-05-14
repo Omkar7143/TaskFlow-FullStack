@@ -1,0 +1,93 @@
+.analytics-page {
+  padding: 30px;
+}
+
+.analytics-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.analytics-top h1 {
+  font-size: 38px;
+  margin-bottom: 5px;
+}
+
+.analytics-top p {
+  color: gray;
+}
+
+.analytics-tabs {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+
+.analytics-tabs button,
+.analytics-tabs select {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.active-tab {
+  background: #5b4bff !important;
+  color: white;
+}
+
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.analytics-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+}
+
+.analytics-card h4 {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.analytics-card h1 {
+  font-size: 42px;
+}
+
+.green h1 {
+  color: green;
+}
+
+.red h1 {
+  color: red;
+}
+
+.graph-container {
+  margin-top: 40px;
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.graph-placeholder {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.graph-bar {
+  width: 80px;
+  height: 180px;
+  background: linear-gradient(to top, #5b4bff, #9f97ff);
+  border-radius: 10px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  color: white;
+  padding-bottom: 10px;
+}
